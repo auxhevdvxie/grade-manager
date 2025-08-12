@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="源文件\课程操作">
+      <UniqueIdentifier>{4376f82e-d6e7-4758-9c63-c8d06c4d506c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\教师操作">
+      <UniqueIdentifier>{1b631503-7a9f-4644-b7b5-082ca0aa7939}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\学生操作">
+      <UniqueIdentifier>{4aa11f56-70cc-40f8-a134-3c82b016d4ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\文件储存">
+      <UniqueIdentifier>{4496d10a-0dc4-49f2-967b-e4d079226c99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\文件读取">
+      <UniqueIdentifier>{afbaae2c-488f-40db-96e2-cdb7e0667172}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="转专业.%28未完成%29.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="添加课程.cpp">
+      <Filter>源文件\课程操作</Filter>
+    </ClCompile>
+    <ClCompile Include="打印课程及查询.cpp">
+      <Filter>源文件\课程操作</Filter>
+    </ClCompile>
+    <ClCompile Include="添加考试.cpp">
+      <Filter>源文件\课程操作</Filter>
+    </ClCompile>
+    <ClCompile Include="添加学生.cpp">
+      <Filter>源文件\学生操作</Filter>
+    </ClCompile>
+    <ClCompile Include="打印学生.cpp">
+      <Filter>源文件\学生操作</Filter>
+    </ClCompile>
+    <ClCompile Include="添加教师.cpp">
+      <Filter>源文件\教师操作</Filter>
+    </ClCompile>
+    <ClCompile Include="打印教师及查询.cpp">
+      <Filter>源文件\教师操作</Filter>
+    </ClCompile>
+    <ClCompile Include="辅助函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="给学生素质类.cpp">
+      <Filter>源文件\学生操作</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\存储 教师_课程节点.cpp">
+      <Filter>源文件\文件储存</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\存储 教师节点.cpp">
+      <Filter>源文件\文件储存</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\存储 课程节点.cpp">
+      <Filter>源文件\文件储存</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\存储 学生_课程节点.cpp">
+      <Filter>源文件\文件储存</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\存储 学生节点.cpp">
+      <Filter>源文件\文件储存</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\读取 教师_课程节点.cpp">
+      <Filter>源文件\文件储存</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\文件存储总控函数.cpp">
+      <Filter>源文件\文件储存</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\文件读取总控函数.cpp">
+      <Filter>源文件\文件读取</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\读取 课程节点.cpp">
+      <Filter>源文件\文件读取</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\读取 素质类节点.cpp">
+      <Filter>源文件\文件读取</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\读取 学生_课程节点.cpp">
+      <Filter>源文件\文件读取</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\读取 学生_素质类节点.cpp">
+      <Filter>源文件\文件读取</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\读取 学生节点.cpp">
+      <Filter>源文件\文件读取</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\课设\文件类CPP\读取 教师节点.cpp">
+      <Filter>源文件\文件读取</Filter>
+    </ClCompile>
+    <ClCompile Include="储存 学生_素质类节点.cpp">
+      <Filter>源文件\文件储存</Filter>
+    </ClCompile>
+    <ClCompile Include="删除教师.cpp">
+      <Filter>源文件\教师操作</Filter>
+    </ClCompile>
+    <ClCompile Include="主函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\课设\3.0\成绩管理系统\成绩管理系统\成绩管理系统\function.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\课设\3.0\成绩管理系统\成绩管理系统\成绩管理系统\struct.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
